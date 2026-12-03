@@ -960,6 +960,11 @@ bool_t BleManager::is_connected( void )
     return ( state == BLEM_STATE_CONNECTED ) ? true : false;
 }
 
+bool_t BleManager::cfg_is_busy( void )
+{
+    return BleConfig.cfg_is_busy();
+}
+
 void BleManager::battery_level_update( uint8_t bat_level )
 {
     /* Update the battery level */

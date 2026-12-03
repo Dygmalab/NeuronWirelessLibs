@@ -40,6 +40,8 @@ class BleManager
     bool_t is_enabled( void );
     bool_t is_connected( void );
 
+    bool_t cfg_is_busy( void );
+
     void battery_level_update( uint8_t bat_level );
 
     void force_ble_set( bool enabled );
