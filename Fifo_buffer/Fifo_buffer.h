@@ -48,7 +48,7 @@ extern "C"
 
 #define FIFO_BUFFER_DEBUG       0
 
-#define INTERNAL_BUFFER_SIZE    3000  // item_size x number of items of the FIFO in Bytes.
+#define INTERNAL_BUFFER_SIZE    2000  // item_size x number of items of the FIFO in Bytes.
 
 
 class Fifo_buffer
