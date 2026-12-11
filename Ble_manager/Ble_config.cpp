@@ -25,8 +25,6 @@
 #define EXIT_IF_ERR_NRF( nrf_err, err, msg ) do{ err = ( nrf_err != NRF_SUCCESS ) ? RESULT_ERR : RESULT_OK; \
                                                  EXIT_IF_ERR( err, msg ); } while(0);
 
-static const ble_device_name_t ble_device_name_local = { BLE_DEVICE_NAME };
-
 /****************************************************/
 /*                    CFG events                    */
 /****************************************************/
@@ -1027,6 +1025,11 @@ bool BleConfig::cfg_is_busy( void )
     {
         return false;
     }
+}
+
+void BleConfig::cfg_ble_device_name_local_set( const ble_device_name_t * p_device_name_local )
+{
+    ble_device_name_local = *p_device_name_local;
 }
 
 const ble_device_name_t * BleConfig::cfg_ble_device_name_local_get( void )

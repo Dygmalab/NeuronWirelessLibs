@@ -97,6 +97,7 @@ class BleConfig
         bool cfg_is_enabled( void );
         bool cfg_is_busy( void );
 
+        void cfg_ble_device_name_local_set( const ble_device_name_t * p_device_name_local );
         const ble_device_name_t * cfg_ble_device_name_local_get( void );
 
         void cfg_current_channel_set( uint8_t channel_id );
@@ -134,6 +135,8 @@ class BleConfig
         } blecfg_state_t;
 
         blecfg_state_t cfg_state;
+
+        ble_device_name_t ble_device_name_local = { BLE_DEVICE_NAME };
 
         blecfg_channel_t cfg_channels[ BLECFG_CHANNELS_COUNT ];
         uint8_t cfg_channels_bond_mask;

@@ -47,6 +47,8 @@ class BleManager
     void force_ble_set( bool enabled );
     bool force_ble_get( void );
 
+    void device_name_local_set( const ble_device_name_t * p_device_name_local );
+
     void run();
 
   private:

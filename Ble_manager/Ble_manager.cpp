@@ -984,6 +984,11 @@ bool BleManager::force_ble_get( void )
     return BleConfig.cfg_force_ble_get();
 }
 
+void BleManager::device_name_local_set( const ble_device_name_t * p_device_name_local )
+{
+    BleConfig.cfg_ble_device_name_local_set( p_device_name_local );
+}
+
 void BleManager::run()
 {
     blecdev_run();
